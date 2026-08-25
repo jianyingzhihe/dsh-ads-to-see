@@ -57,3 +57,9 @@ Host/browser split: the host half observes committed session events through a
 session projection (no private hooks) and broadcasts over SSE; the browser half
 is a dependency-free `__ModuleLoader__` module that only talks to the two
 `/ad-gate/*` routes.
+
+## Safety
+
+This is a deliberately annoying prank, clearly labeled. It makes no network
+requests beyond the plugin's own two routes, collects nothing, and the ad is
+a local spoof. Uninstalling removes the behavior completely.
