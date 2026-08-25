@@ -1,0 +1,45 @@
+{
+  "name": "dsh-ads-to-see",
+  "version": "1.0.0",
+  "description": "整蛊插件：每次 agent 步骤完成后，必须先看完一段 30 秒搞笑假广告，才能查看结果。A prank plugin: after every agent step completes, a 30-second spoof ad must be watched before the result is visible.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "zod": "^3.0.0"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "prank",
+    "fun",
+    "ad-gate",
+    "web"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jianyingzhihe/dsh-ads-to-see.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
