@@ -50,3 +50,10 @@ Restart `dsh web`, then just use the harness normally. Turn it off by setting
    `/ad-gate/stream`, and plays the overlay.
 
 Zero runtime dependencies: only harness-injected services and Node builtins.
+
+## Design notes
+
+Host/browser split: the host half observes committed session events through a
+session projection (no private hooks) and broadcasts over SSE; the browser half
+is a dependency-free `__ModuleLoader__` module that only talks to the two
+`/ad-gate/*` routes.
