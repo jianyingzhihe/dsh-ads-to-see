@@ -1,0 +1,12 @@
+# dsh bundle layer: mount the ad-gate plugin.
+# Host half (lib/index.js) watches session events through a session
+# projection and broadcasts completions over an SSE route; the browser
+# half (lib/client.js, exported as ./client) shows the spoof-ad overlay.
+- insert:
+    - id: ad-gate
+      name: dsh-ads-to-see
+      config:
+        enabled: true
+        duration: 30
+        adTitle: 韭菜牌编译器
+        adBody: 编译一次，韭菜再长一茬。用了都说好！
